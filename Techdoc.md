@@ -1,0 +1,1 @@
+This section will document how the specific endpoints work, what is currently possible and what is missing for full functionality.
